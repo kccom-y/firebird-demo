@@ -13,7 +13,7 @@ The demo reads a temperature sensor value and triggers an audible/visual alert u
 ## Hardware (Demo Setup)
 - Arduino board (e.g., UNO/Nano)
 - Temperature sensor connected to A1 (analog)
-- Flame sensor connected to A0 (analog) *(optional / for debugging)*
+- Flame sensor connected to A0 (analog)
 - Buzzer connected to D8
 - RGB LED connected to PWM pins: R(D9), G(D10), B(D11)
 - Buttons connected to D2/D3/D4 using `INPUT_PULLUP`
